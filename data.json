@@ -1,11 +1,5 @@
 {
   "competitions": {
-    "Pinnacle | 15km Individual Kontiolahti - Women": "2026-11-26T00:01:09.134428",
-    "Pinnacle | Giant Slalom Killington - 5004 - Women": "2026-11-26T00:01:09.134428",
-    "Pinnacle | 10km Classic Ruka - 0578 - Women": "2026-11-26T00:01:09.134428",
-    "Pinnacle | 20km Individual Kontiolahti": "2026-11-26T00:01:09.134428",
-    "Pinnacle | Giant Slalom Copper Mountain - 0015": "2026-11-26T00:01:09.134428",
-    "Pinnacle | Sprint Classic Ruka - 0005": "2026-11-26T07:29:05.318939",
     "Pinnacle | Giant Slalom Copper Mountain - 0005": "2026-11-27T09:46:46.747061",
     "Pinnacle | Slalom Killington - 5005 - Women": "2026-11-27T09:46:46.747061",
     "Betify | Ruka 10km Interval Start (C)": "2026-11-27T09:46:46.747061",
@@ -27,6 +21,14 @@
     "MyStake | Race ": "2026-12-01T20:30:26.422532",
     "Pinnacle | 10km Interval Classic - Trondheim 0008": "2026-12-02T16:23:51.515836",
     "Pinnacle | 10km Sprint Hochfilzen": "2026-12-02T16:23:51.515836",
-    "Pinnacle | 10km Interval Classic - Trondheim 0579 - Women": "2026-12-02T16:23:51.515836"
+    "Pinnacle | 10km Interval Classic - Trondheim 0579 - Women": "2026-12-02T16:23:51.515836",
+    "Betify | Hochfilzen Sprint": "2026-12-03T18:21:37.105099",
+    "Betify | Hochfilzen Sprint, Women": "2026-12-03T18:21:37.105099",
+    "Pinnacle | Skiathlon Mix Trondheim - 0014": "2026-12-03T18:21:37.105099",
+    "Pinnacle | 7.5km Sprint Hochfilzen - Women": "2026-12-03T18:21:37.105099",
+    "Betify | Beaver Creek Giant Slalom": "2026-12-03T18:21:37.105099",
+    "Pinnacle | Giant Slalom Beaver Creek - 0011": "2026-12-03T18:21:37.105099",
+    "Betify | Trondheim 10km Interval Start Classic Women": "2026-12-03T18:21:37.105099",
+    "Betify | Trondheim 10km Interval Start Classic": "2026-12-03T18:21:37.105099"
   }
 }
