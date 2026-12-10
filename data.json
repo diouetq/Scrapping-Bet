@@ -1,13 +1,5 @@
 {
   "competitions": {
-    "Betify | Hochfilzen Sprint": "2026-12-03T18:21:37.105099",
-    "Betify | Hochfilzen Sprint, Women": "2026-12-03T18:21:37.105099",
-    "Pinnacle | Skiathlon Mix Trondheim - 0014": "2026-12-03T18:21:37.105099",
-    "Pinnacle | 7.5km Sprint Hochfilzen - Women": "2026-12-03T18:21:37.105099",
-    "Betify | Beaver Creek Giant Slalom": "2026-12-03T18:21:37.105099",
-    "Pinnacle | Giant Slalom Beaver Creek - 0011": "2026-12-03T18:21:37.105099",
-    "Betify | Trondheim 10km Interval Start Classic Women": "2026-12-03T18:21:37.105099",
-    "Betify | Trondheim 10km Interval Start Classic": "2026-12-03T18:21:37.105099",
     "Pinnacle | Downhill Beaver Creek - 0009": "2026-12-04T09:47:04.758015",
     "Betify | Beaver Creek Downhill (Day1)": "2026-12-04T09:47:04.758015",
     "Betify | Trondheim Sprint Free Women": "2026-12-04T18:27:21.042888",
@@ -29,6 +21,8 @@
     "Pinnacle | Sprint Skate Davos - 0019": "2026-12-10T04:04:47.127995",
     "Pinnacle | 10km Sprint Le Grand Bornand": "2026-12-10T04:04:47.127995",
     "Pinnacle | Sprint Skate Davos - 0018 - Women": "2026-12-10T04:04:47.127995",
-    "Betify | Davos Sprint Free Women": "2026-12-10T04:04:47.127995"
+    "Betify | Davos Sprint Free Women": "2026-12-10T04:04:47.127995",
+    "Pinnacle | Giant Slalom Val d'Isere - 0012": "2026-12-10T19:32:18.753788",
+    "Pinnacle | Slalom Val d'Isere - 0013": "2026-12-10T19:32:18.753788"
   }
 }
