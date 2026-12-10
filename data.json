@@ -1,8 +1,5 @@
 {
   "competitions": {
-    "Pinnacle | 10km Interval Classic - Trondheim 0008": "2026-12-02T16:23:51.515836",
-    "Pinnacle | 10km Sprint Hochfilzen": "2026-12-02T16:23:51.515836",
-    "Pinnacle | 10km Interval Classic - Trondheim 0579 - Women": "2026-12-02T16:23:51.515836",
     "Betify | Hochfilzen Sprint": "2026-12-03T18:21:37.105099",
     "Betify | Hochfilzen Sprint, Women": "2026-12-03T18:21:37.105099",
     "Pinnacle | Skiathlon Mix Trondheim - 0014": "2026-12-03T18:21:37.105099",
@@ -27,6 +24,11 @@
     "Pinnacle | Skiathlon Mix Trondheim - 0013 - Women": "2026-12-06T07:13:49.012534",
     "Pinnacle | 4x6km Relay Hochfilzen - Women": "2026-12-06T07:13:49.012534",
     "Betify | Annecy-Le Grand Bornand Sprint": "2026-12-09T13:06:44.335081",
-    "Betify | Annecy-Le Grand Bornand Sprint, Women": "2026-12-09T13:06:44.335081"
+    "Betify | Annecy-Le Grand Bornand Sprint, Women": "2026-12-09T13:06:44.335081",
+    "Pinnacle | 7.5km Sprint Le Grand Bornand - Women": "2026-12-10T04:04:47.127995",
+    "Pinnacle | Sprint Skate Davos - 0019": "2026-12-10T04:04:47.127995",
+    "Pinnacle | 10km Sprint Le Grand Bornand": "2026-12-10T04:04:47.127995",
+    "Pinnacle | Sprint Skate Davos - 0018 - Women": "2026-12-10T04:04:47.127995",
+    "Betify | Davos Sprint Free Women": "2026-12-10T04:04:47.127995"
   }
 }
