@@ -1,9 +1,5 @@
 {
   "competitions": {
-    "Pinnacle | Abu Dhabi Grand Prix": "2026-12-05T18:04:29.725074",
-    "Pinnacle | 4x7.5km Relay Hochfilzen": "2026-12-05T23:59:27.110717",
-    "Pinnacle | Skiathlon Mix Trondheim - 0013 - Women": "2026-12-06T07:13:49.012534",
-    "Pinnacle | 4x6km Relay Hochfilzen - Women": "2026-12-06T07:13:49.012534",
     "Betify | Annecy-Le Grand Bornand Sprint": "2026-12-09T13:06:44.335081",
     "Betify | Annecy-Le Grand Bornand Sprint, Women": "2026-12-09T13:06:44.335081",
     "Pinnacle | 7.5km Sprint Le Grand Bornand - Women": "2026-12-10T04:04:47.127995",
@@ -18,6 +14,12 @@
     "Pinnacle | HS142 Titisee-Neustadt - 0321 - Team Event": "2026-12-11T09:51:55.642511",
     "Pinnacle | 12.5km Pursuit Le Grand Bornand": "2026-12-12T02:58:01.485575",
     "Betify | Beaver Creek Downhill Day 2 Women": "2026-12-12T17:57:37.638040",
-    "Pinnacle | Downhill Beaver Creek - 5011 - Women Event 2": "2026-12-12T17:57:37.638040"
+    "Pinnacle | Downhill Beaver Creek - 5011 - Women Event 2": "2026-12-12T17:57:37.638040",
+    "Pinnacle | 12.5km Mass Start Le Grand Bornand - Women": "2026-12-13T07:26:57.116820",
+    "Betify | Annecy-Le Grand Bornand Mass start, Women": "2026-12-13T07:26:57.116820",
+    "Pinnacle | 15km Mass Start Le Grand Bornand": "2026-12-13T07:26:57.116820",
+    "Betify | Val d'Isere Slalom": "2026-12-13T07:26:57.116820",
+    "Pinnacle | 5km Mass Start Skate Davos - 0580 - Women": "2026-12-13T07:26:57.116820",
+    "Betify | Annecy-Le Grand Bornand Mass start": "2026-12-13T07:26:57.116820"
   }
 }
